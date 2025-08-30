@@ -8,10 +8,10 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Arthur Lima Mendes
+- Matricula: 901170
+- Proposta de projeto escolhida: Página Informativa sobre IA
+- Breve descrição sobre seu projeto: Página que apresenta, em uma home-page, conceitos e projetos de IA de forma básica, com o objetivo de facilitar o entendimento do assunto para as pessoas. A home contém um cabeçalho com navegação, seção de conteúdo com artigos curtos (ex.: ChatGPT, DALL·E, Codex), e uma barra lateral com um pequeno formulário de inscrição e links rápidos.
 
 
 ## Print do(s) wireframe(s) criado

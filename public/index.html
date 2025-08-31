@@ -4,133 +4,122 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OpenAI - Inovação em Inteligência Artificial</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f9;
-            color: #333;
-        }
-
-        header {
-            background-color: #0d47a1;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
-
-        .container {
-            display: flex;
-            margin: 20px;
-        }
-
-        .conteudo {
-            flex: 3;
-            background: white;
-            padding: 20px;
-            border-radius: 8px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
-            margin-right: 20px;
-        }
-
-        .sidebar {
-            flex: 1;
-            background: #e3f2fd;
-            padding: 20px;
-            border-radius: 8px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
-        }
-
-        h2 {
-            color: #0d47a1;
-        }
-
-        a {
-            text-decoration: none;
-            color: #0d47a1;
-            font-weight: bold;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        .curiosidade {
-            background: #f0f8ff;
-            padding: 10px;
-            border-left: 4px solid #0d47a1;
-            margin: 15px 0;
-            border-radius: 5px;
-        }
-
-        footer {
-            text-align: center;
-            background: #0d47a1;
-            color: white;
-            padding: 15px;
-            margin-top: 20px;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>OpenAI - Inovação em Inteligência Artificial</h1>
-        <p>Explorando o futuro da IA para toda a humanidade</p>
+    <header class="site-header">
+        <div class="header-inner container">
+            <h1 class="logo">Open<span>AI</span></h1>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="#sobre" class="active">Sobre</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#impacto">Impacto</a></li>
+                    <li><a href="#missao">Missão</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <div class="container">
-        <div class="conteudo">
-            <h2>Sobre a OpenAI</h2>
-            <p>
-                A <strong>OpenAI</strong> é uma organização de pesquisa em inteligência artificial fundada em 2015 por Elon Musk, Sam Altman e outros investidores do Vale do Silício. 
-                Seu objetivo principal é garantir que os avanços em IA sejam benéficos para toda a humanidade, promovendo segurança, ética e acessibilidade na tecnologia.
-            </p>
+    <main class="container layout">
+        <section class="content">
+            
+            <article id="sobre" class="hero">
+                <img src="https://picsum.photos/800/200" alt="Imagem ilustrativa sobre IA">
+                <div class="hero-text">
+                    <h2>Sobre a OpenAI</h2>
+                    <p>
+                        A <strong>OpenAI</strong> é uma organização de pesquisa em inteligência artificial fundada em 2015 por Elon Musk, Sam Altman e outros investidores do Vale do Silício. 
+                        Seu objetivo principal é garantir que os avanços em IA sejam benéficos para toda a humanidade, promovendo segurança, ética e acessibilidade na tecnologia.
+                    </p>
+                </div>
+            </article>
 
-            <h2>Principais Produtos</h2>
-            <ul>
-                <li><strong>ChatGPT</strong> - modelo de linguagem capaz de conversar, criar textos, responder dúvidas e até programar.</li>
-                <li><strong>DALL·E</strong> - sistema de IA que cria imagens realistas a partir de descrições em texto.</li>
-                <li><strong>Códex</strong> - tecnologia que auxilia desenvolvedores a gerar código automaticamente.</li>
-                <li><strong>Whisper</strong> - ferramenta de reconhecimento de fala para transcrição e tradução de áudio.</li>
-            </ul>
+            <section id="produtos" class="articles">
+                <article class="card">
+                    <img src="https://picsum.photos/400/250" alt="Imagem ilustrativa de ChatGPT">
+                    <div class="card-body">
+                        <h3>ChatGPT</h3>
+                        <p>Modelo de linguagem capaz de conversar, criar textos, responder dúvidas e até programar.</p>
+                    </div>
+                </article>
 
-            <h2>Impacto no Mercado</h2>
-            <p>
-                A OpenAI transformou a forma como empresas e pessoas interagem com a tecnologia. Grandes empresas como Microsoft, Google e diversas startups já utilizam suas ferramentas 
-                para otimizar processos, criar produtos inovadores e aumentar a produtividade. 
-                Hoje, a IA deixou de ser apenas um conceito futurista e passou a estar presente no dia a dia de milhões de pessoas.
-            </p>
+                <article class="card">
+                    <img src="https://picsum.photos/401/250" alt="Imagem ilustrativa de DALL·E">
+                    <div class="card-body">
+                        <h3>DALL·E</h3>
+                        <p>Sistema de IA que cria imagens realistas a partir de descrições em texto.</p>
+                    </div>
+                </article>
 
-            <div class="curiosidade">
-                <h3>Curiosidade</h3>
-                <p>
-                    Em 2019, a <strong>Microsoft</strong> investiu mais de <strong>1 bilhão de dólares</strong> na OpenAI, tornando-se sua parceira estratégica no desenvolvimento de tecnologias em nuvem e IA.
-                </p>
-            </div>
+                <article class="card">
+                    <img src="https://picsum.photos/402/250" alt="Imagem ilustrativa de Codex">
+                    <div class="card-body">
+                        <h3>Códex</h3>
+                        <p>Tecnologia que auxilia desenvolvedores a gerar código automaticamente.</p>
+                    </div>
+                </article>
 
-            <h2>Missão e Valores</h2>
-            <p>
-                A missão da OpenAI é garantir que a inteligência artificial seja usada de maneira segura e justa. 
-                Ela busca equilibrar o desenvolvimento tecnológico com preocupações éticas, como privacidade, segurança e impactos sociais da automação.
-            </p>
-        </div>
+                <article class="card">
+                    <img src="https://picsum.photos/403/250" alt="Imagem ilustrativa de Whisper">
+                    <div class="card-body">
+                        <h3>Whisper</h3>
+                        <p>Ferramenta de reconhecimento de fala para transcrição e tradução de áudio.</p>
+                    </div>
+                </article>
+            </section>
+
+            <section id="impacto">
+                <article class="curiosidade">
+                    <h3>Impacto no Mercado</h3>
+                    <p>
+                        A OpenAI transformou a forma como empresas e pessoas interagem com a tecnologia. 
+                        Grandes empresas como Microsoft, Google e diversas startups já utilizam suas ferramentas 
+                        para otimizar processos, criar produtos inovadores e aumentar a produtividade. 
+                    </p>
+                </article>
+            </section>
+
+            <section id="missao">
+                <article>
+                    <h2>Missão e Valores</h2>
+                    <p>
+                        A missão da OpenAI é garantir que a inteligência artificial seja usada de maneira segura e justa. 
+                        Ela busca equilibrar o desenvolvimento tecnológico com preocupações éticas, como privacidade, segurança e impactos sociais da automação.
+                    </p>
+                </article>
+            </section>
+
+        </section>
 
         <aside class="sidebar">
-            <h2>Links úteis</h2>
-            <ul>
-                <li><a href="https://openai.com" target="_blank">🌐 Site oficial da OpenAI</a></li>
-                <li><a href="https://openai.com/research" target="_blank">📊 Pesquisas em IA</a></li>
-                <li><a href="https://openai.com/blog" target="_blank">📰 Blog da OpenAI</a></li>
-                <li><a href="https://openai.com/dall-e" target="_blank">🎨 Conheça o DALL·E</a></li>
-                <li><a href="https://platform.openai.com/" target="_blank">💻 Plataforma para desenvolvedores</a></li>
-            </ul>
-        </aside>
-    </div>
+            <div class="widget">
+                <h2>Links úteis</h2>
+                <ul>
+                    <li><a href="https://openai.com" target="_blank">🌐 Site oficial da OpenAI</a></li>
+                    <li><a href="https://openai.com/research" target="_blank">📊 Pesquisas em IA</a></li>
+                    <li><a href="https://openai.com/blog" target="_blank">📰 Blog da OpenAI</a></li>
+                    <li><a href="https://openai.com/dall-e" target="_blank">🎨 Conheça o DALL·E</a></li>
+                    <li><a href="https://platform.openai.com/" target="_blank">💻 Plataforma para desenvolvedores</a></li>
+                </ul>
+            </div>
 
-    <footer>
-        <p>Projeto acadêmico - Engenharia de Software (1º semestre) | Criado apenas para fins educacionais</p>
+            <div class="widget">
+                <h2>Inscreva-se</h2>
+                <form class="form-news">
+                    <input type="text" placeholder="Digite seu nome" required>
+                    <input type="email" placeholder="Digite seu e-mail" required>
+                    <button type="submit">Cadastrar</button>
+                </form>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner container">
+            <p>Projeto acadêmico - Engenharia de Software (1º semestre) | Criado apenas para fins educacionais</p>
+        </div>
     </footer>
 
 </body>
